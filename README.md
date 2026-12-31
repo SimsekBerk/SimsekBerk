@@ -1,28 +1,49 @@
-<h1 align="center">Hi, I'm Samet Berk Şimşek 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Samet Berk Şimşek, Security and Web3 Developer" width="100%">
+</picture>
 
-<p align="center"><b>Security &amp; Web3 Developer</b></p>
-<p align="center">Offensive security tooling · Smart-contract engineering · CVE research</p>
+<br>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sametberksimsek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/punchcakess"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"/></a>
+I build offensive security tooling and engineer smart contracts, with a focus on CVE research, DDoS detection and account abstraction.
+
+<p>
+  <a href="https://www.linkedin.com/in/sametberksimsek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://x.com/punchcakess"><img src="https://img.shields.io/badge/@punchcakess-21262d?style=for-the-badge&logo=x&logoColor=white" alt="X: @punchcakess"></a>
 </p>
 
----
+## Focus
 
-### 🔭 Focus
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Offensive security</h3>
+      <p>Vulnerability research, CVE analysis and exploit development for authorized testing.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Network defense</h3>
+      <p>Flow-based DDoS detection and network defense tooling.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Web3</h3>
+      <p>Smart contracts, account abstraction and on-chain security.</p>
+    </td>
+  </tr>
+</table>
 
-- **Offensive & Defensive Security** — vulnerability research, exploit development, and network defense tooling
-- **Web3 / Blockchain** — smart contracts, account abstraction, and on-chain security
+## Stack
 
-
-### 🧰 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat&logo=hardhat&logoColor=black)
-![Foundry](https://img.shields.io/badge/Foundry-000000?style=flat&logo=foundry&logoColor=white)
+<p>
+  <strong>Languages</strong><br>
+    <img src="https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+    <img src="https://img.shields.io/badge/Go-21262d?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go">
+    <img src="https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+    <img src="https://img.shields.io/badge/Rust-21262d?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+    <img src="https://img.shields.io/badge/Solidity-21262d?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity">
+</p>
+<p>
+  <strong>Tools and platforms</strong><br>
+    <img src="https://img.shields.io/badge/Node.js-21262d?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+    <img src="https://img.shields.io/badge/Hardhat-21262d?style=for-the-badge&logo=hardhat&logoColor=FFF100" alt="Hardhat">
+    <img src="https://img.shields.io/badge/Foundry-21262d?style=for-the-badge&logo=foundry&logoColor=white" alt="Foundry">
+</p>

@@ -5,7 +5,7 @@
 
 <br>
 
-I'm an electronics and communication engineer. I work on electronic systems, build offensive security tooling and engineer smart contracts, with a focus on CVE research, DDoS detection and account abstraction.
+
 
 <p>
   <a href="https://www.linkedin.com/in/sametberksimsek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>

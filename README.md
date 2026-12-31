@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Samet Berk Şimşek, Security and Web3 Developer" width="100%">
+  <img src="assets/banner-light.svg" alt="Samet Berk Şimşek, Electronics and Communication Engineer, Security and Web3 Developer" width="100%">
 </picture>
 
 <br>
 
-I build offensive security tooling and engineer smart contracts, with a focus on CVE research, DDoS detection and account abstraction.
+I'm an electronics and communication engineer. I work on electronic systems, build offensive security tooling and engineer smart contracts, with a focus on CVE research, DDoS detection and account abstraction.
 
 <p>
   <a href="https://www.linkedin.com/in/sametberksimsek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -16,15 +16,21 @@ I build offensive security tooling and engineer smart contracts, with a focus on
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h3>Electronics and communication</h3>
+      <p>Working with electronic systems as an electronics and communication engineer.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3>Offensive security</h3>
       <p>Vulnerability research, CVE analysis and exploit development for authorized testing.</p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>Network defense</h3>
       <p>Flow-based DDoS detection and network defense tooling.</p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>Web3</h3>
       <p>Smart contracts, account abstraction and on-chain security.</p>
     </td>

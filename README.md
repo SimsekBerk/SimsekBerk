@@ -15,17 +15,6 @@
 - **Offensive & Defensive Security** — vulnerability research, exploit development, and network defense tooling
 - **Web3 / Blockchain** — smart contracts, account abstraction, and on-chain security
 
-### 🚀 Selected Projects
-
-**Security**
-- **[NemesIIS Scanner](https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner)** — Pre-auth RCE scanner & exploit for IIS + ASP.NET · `CVE-2026-142748` · CVSS 9.8
-- **[DDoS Detection](https://github.com/SimsekBerk/DDOS-Detection)** — Flow-based (NetFlow/IPFIX/sFlow) detection with BGP FlowSpec/RTBH mitigation orchestration
-- **[EvilTwin](https://github.com/SimsekBerk/DefCon-EvilTwin)** — EVM signature-malleability (low-s) vulnerability hunter
-
-**Web3**
-- **[Account Abstraction](https://github.com/SimsekBerk/AccountAbstraction)** — ERC-4337 smart-contract wallet experiments
-- **[SurpriseMonadNFT](https://github.com/SimsekBerk/SurpriseMonadNFT)** — Feature-rich ERC-721 (Merkle allow-list, ERC-4907 rentals, ERC-2981 royalties)
-- **[Turbin3 Exercises](https://github.com/SimsekBerk/Turbin3-Exercises)** — Solana development from the Turbin3 builders cohort
 
 ### 🧰 Tech Stack
 
